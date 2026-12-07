@@ -46,3 +46,17 @@ footer{background:#1b0e05;color:#cdbba3;padding:40px 0 90px;font-size:.93rem}foo
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 @media(max-width:780px){.hgrid{grid-template-columns:1fr}section{padding:40px 0}.hero{padding:36px 0 44px}}
 @media print{header,footer,.fl,.btn{display:none}}
+.area-hero{grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:start}
+.area-enquiry{width:100%;max-width:360px;justify-self:end;padding:16px;margin-top:0}
+.area-enquiry h2{font-size:clamp(1.35rem,2.1vw,1.65rem);margin-bottom:8px}
+.area-enquiry>p{font-size:.87rem;line-height:1.45;margin-bottom:8px;color:var(--w)}
+.area-enquiry>p a{color:var(--r);font-weight:700;text-decoration:underline}
+.area-enquiry form.q{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-width:none}
+.area-enquiry form.q label{font-size:.83rem;line-height:1.35;color:var(--w)}
+.area-enquiry form.q label:nth-of-type(n+3),.area-enquiry form.q button,.area-enquiry form.q .out{grid-column:1/-1}
+.area-enquiry form.q input,.area-enquiry form.q select{padding:8px 10px;font-size:.9rem}
+.area-enquiry form.q .btn{padding:8px 14px;font-size:.92rem;margin:0}
+.area-enquiry form.q .out{padding:10px;font-size:.85rem}
+.area-enquiry .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:780px){.area-hero{grid-template-columns:1fr}.area-enquiry{max-width:460px;justify-self:start}}
+@media(max-width:480px){.area-enquiry form.q{grid-template-columns:1fr}}
