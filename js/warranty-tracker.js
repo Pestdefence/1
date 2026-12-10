@@ -11,7 +11,7 @@
     supabaseRestUrl: 'https://xoqgrmycmbxftbprqyql.supabase.co/functions/v1/warranty-lookup',
     // Public project key only; never put the service-role key in this file.
     supabaseAnonKey: 'sb_publishable_bvO2f03qlLgeL1H5OBZf8Q_ABRsvs8S',
-    turnstileSiteKey: '0x4AAAAAAGos8eLoCnpnjS8pfVUH7pCWWXE',
+    turnstileSiteKey: '0x4AAAAAAGos8bpMuU-FE-qB',
     sampleRecords: [
       {
         certificate_id: 'SPC-2026-1042',
@@ -50,6 +50,13 @@
       }
     ]
   };
+  var isLocalPreview = window.location.hostname === 'localhost' ||
+    window.location.hostname === '127.0.0.1';
+  if (isLocalPreview) {
+    config.supabaseRestUrl = '';
+    config.supabaseAnonKey = '';
+    config.turnstileSiteKey = '';
+  }
 
   // Required CSV columns: certificate_id, phone, client_name, location, service_type,
   // start_date, expiry_date, next_inspection, status, notes.
@@ -401,7 +408,10 @@
       notice.textContent = error.message || 'The demo certificate could not be shown.';
     });
   });
-  if (!config.googleSheetsUrl && !config.supabaseRestUrl) {
+  if (isLocalPreview) {
+    sourceNotice.hidden = false;
+    sourceNotice.textContent = 'Local preview: only fictional demo certificates are available. Use the live website for real warranty lookups.';
+  } else if (!config.googleSheetsUrl && !config.supabaseRestUrl) {
     sourceNotice.hidden = false;
     sourceNotice.textContent = 'Demo mode: sample certificates only. Configure a protected production lookup before accepting real customer records.';
   }
