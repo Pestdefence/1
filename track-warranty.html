@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer Warranty Check &amp; Service Tracking | Pest Defence</title>
+<meta name="description" content="Check a Pest Defence treatment certificate, warranty status and scheduled service timeline. Demo certificates are available for preview.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://www.pestdefence.in/track-warranty.html">
+<meta name="theme-color" content="#2a1608">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=7">
+<link rel="stylesheet" href="/css/pest-tools.css?v=2">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="/"><svg width="30" height="34" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1 33 7v11c0 10-7 16-16 19C8 34 1 28 1 18V7z" fill="#f59e0b"/><path d="m10 19 5 5 10-11" fill="none" stroke="#2a1608" stroke-width="3.5"/></svg><span>Pest Defence<small>Termite specialists</small></span></a><nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/serving-areas/">Serving Areas</a><a href="/track-warranty.html" aria-current="page">Track Warranty</a><a href="/termite-guide/">Termite Guide</a><a href="/tools/">Play &amp; Tools</a><a href="/contact/">Contact</a></nav></div></header>
+<main>
+<div class="ph"><div class="wrap"><div class="cr"><a href="/">Home</a> / Track Warranty</div><div class="eb">Customer service portal</div><h1>Warranty check &amp; service tracking</h1><p>Enter the certificate ID and registered mobile number printed on your service record to view coverage dates and scheduled checkups.</p></div></div>
+<section><div class="wrap">
+<div class="tool warranty-lookup">
+<h2>Certificate lookup</h2>
+<p>Demo certificates are fictional. On the live site, certificate and registered mobile details are checked securely.</p>
+<form class="tool-form" id="warranty-lookup-form">
+<label for="warranty-id">Warranty / Certificate ID<input id="warranty-id" name="certificate_id" required autocomplete="off" placeholder="e.g. SPC-2026-1042"></label>
+<label for="warranty-phone">Registered mobile number<input id="warranty-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" pattern="\+?[0-9]{10,13}" placeholder="10-digit mobile number"></label>
+<button class="btn" type="submit">Check warranty</button>
+<p class="tool-note">Demo certificate: <strong>SPC-2026-1042</strong> · mobile <strong>9000001042</strong></p>
+</form>
+<button class="btn dk" id="warranty-demo" type="button">Try Demo Certificate</button>
+<p class="warranty-notice" id="warranty-source-note" role="status" hidden></p>
+<p class="warranty-notice" id="warranty-notice" role="alert" hidden></p>
+</div>
+<div id="warranty-result" hidden aria-live="polite"></div>
+<p class="tool-disclaimer">Demo records are fictional and for preview only. A Google Sheets published CSV is public to anyone with its URL; do not use it to store or serve private customer data. Use a protected backend lookup for real certificates.</p>
+</div></section>
+</main>
+<footer><div class="wrap grid"><div><h3>Pest Defence</h3><p>Termite specialists for homes, offices and new construction in Jaipur and Rajasthan.</p></div><div><h3>Services</h3><a href="/services/pre-construction-anti-termite-treatment/">Pre-Construction Treatment</a><a href="/services/post-construction-anti-termite-treatment/">Post-Construction Treatment</a><a href="/services/termite-wood-and-furniture-treatment/">Wood and Furniture Treatment</a><a href="/services/commercial-termite-amc/">Commercial Termite AMC</a></div><div><h3>Learn</h3><a href="/serving-areas/">Serving Areas</a><a href="/track-warranty.html">Track Warranty</a><a href="/termite-guide/">Termite guide</a><a href="/tools/">Play and tools</a><a href="/faq/">FAQ</a><a href="/about/">About</a></div><div><h3>Contact</h3><a href="tel:+919024362605">+91 90243 62605</a><a href="mailto:info@pestdefence.in">info@pestdefence.in</a><p>29, Gomati Nagar, Fatehpuriya, Beawar, Rajasthan 305901, India</p><a href="/privacy-policy/">Privacy Policy</a></div></div><div class="wrap"><p>© 2026 Pest Defence</p></div></footer>
+<a class="fl" href="https://wa.me/919024362605" rel="noopener">WhatsApp</a>
+<script src="/js/warranty-tracker.js?v=4" defer></script>
+</body>
+</html>
