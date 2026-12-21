@@ -1,13 +1,11 @@
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const allowedOrigins = new Set([
-  'https://www.pestdefence.in',
   'https://pestdefence.in',
   'http://127.0.0.1:8765',
   'http://localhost:8765'
 ]);
 const allowedHostnames = new Set([
-  'www.pestdefence.in',
   'pestdefence.in',
   '127.0.0.1',
   'localhost'
@@ -34,7 +32,7 @@ Deno.serve(async (request: Request) => {
     return new Response('Origin not allowed', { status: 403 });
   }
   if (request.method === 'OPTIONS') {
-    return new Response('ok', { status: 204, headers: headersFor(origin) });
+    return new Response(null, { status: 204, headers: headersFor(origin) });
   }
   if (request.method !== 'POST') {
     return respond({ error: 'Method not allowed.' }, 405, origin);

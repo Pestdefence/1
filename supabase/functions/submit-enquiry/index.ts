@@ -1,9 +1,7 @@
 const allowedOrigins = [
-  'https://www.pestdefence.in',
   'https://pestdefence.in'
 ];
 const allowedHostnames = new Set([
-  'www.pestdefence.in',
   'pestdefence.in'
 ]);
 
@@ -35,7 +33,7 @@ Deno.serve(async (req) => {
 
   const origin = requestOrigin || allowedOrigins[0];
   if (req.method === 'OPTIONS') {
-    return new Response('ok', {
+    return new Response(null, {
       status: 204,
       headers: {
         'Access-Control-Allow-Origin': origin,

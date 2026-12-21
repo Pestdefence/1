@@ -60,7 +60,7 @@
         'Indicative range: ' + formatMoney(low) + ' – ' + formatMoney(high)
       ].join('\n');
       link.href = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message);
-      link.setAttribute('aria-label', 'Send the estimate details on WhatsApp');
+      link.setAttribute('aria-label', 'Send Estimate on WhatsApp');
     }
 
     range.addEventListener('input', function () { number.value = range.value; calculate(); });
